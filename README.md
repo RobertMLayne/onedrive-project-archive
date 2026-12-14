@@ -1,13 +1,9 @@
 # OneDrive Project Archive
 
-This repository contains archived project files from OneDrive synchronization.
+A clone contains this README and [`.gitignore`](.gitignore). Restoring a project
+requires a separate copy of its OneDrive archive.
 
-## Files
+Git ignores untracked files matching `*.zip`, `*.tar.gz`, `*.7z`, and `*.rar`
+regardless of file size.
 
-Large archive files are stored locally and ignored by git:
-- *.zip (Archive files)
-- Large binary files
-
-## Note
-
-Files larger than 100MB are excluded from version control to comply with GitHub limits.
+Run `git check-ignore -v -- example.zip` to see which rule applies to a file.
